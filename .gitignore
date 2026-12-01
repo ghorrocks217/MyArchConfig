@@ -1,0 +1,46 @@
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+*~
+
+# Backup directories
+*.backup
+backup/
+backups/
+
+# Cache
+.cache/
+cache/
+**/cache/
+
+# Logs
+*.log
+logs/
+
+# Runtime files
+*.pid
+*.sock
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# CAVA temporary files
+cava.log
