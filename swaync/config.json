@@ -1,0 +1,22 @@
+{
+    "ignore-gtk-theme": true,
+    "positionX": "right",
+    "positionY": "top",
+    "layer": "overlay",
+    "control-center-layer": "top",
+    "layer-shell": true,
+    "control-center-width": 420,
+    "notification-window-width": 380,
+    "control-center-margin-top": 10,
+    "control-center-margin-right": 10,
+    "notification-grouping": true,
+    "relative-timestamps": true,
+    "transition-time": 200,
+    "widgets": [
+        "title",
+        "dnd",
+        "mpris",
+        "volume",
+        "notifications"
+    ]
+}
