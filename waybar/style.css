@@ -1,0 +1,156 @@
+
+@import "colors.css";
+
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    font-weight: 600;
+    min-height: 0;
+    border: none;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+window#waybar {
+    background: transparent;
+    color: @foreground;
+}
+
+/* Layout */
+.modules-left,
+.modules-center,
+.modules-right {
+    margin: 5px 4px;
+}
+
+/* Workspaces */
+#workspaces {
+    background: alpha(@surface_container, 0.94);
+    border: 1px solid alpha(@outline_variant, 0.35);
+    border-radius: 15px;
+    padding: 3px 5px;
+}
+
+#workspaces button {
+    color: @on_surface_variant;
+    background: transparent;
+    padding: 0 11px;
+    margin: 2px;
+    border-radius: 11px;
+    transition: all 0.2s ease;
+}
+
+#workspaces button.active {
+    color: @on_primary;
+    background: @primary;
+}
+
+#workspaces button:hover {
+    color: @primary;
+    background: alpha(@primary, 0.15);
+}
+
+#workspaces button.urgent {
+    color: @on_error;
+    background: @error;
+}
+
+/* Window title */
+#window {
+    color: @on_surface_variant;
+    background: alpha(@surface_container, 0.65);
+    border-radius: 14px;
+    padding: 5px 15px;
+    margin: 0 5px;
+    font-weight: 500;
+}
+
+/* Clock */
+#clock {
+    color: @primary;
+    background: alpha(@surface_container, 0.96);
+    border: 1px solid alpha(@primary, 0.3);
+    border-radius: 15px;
+    padding: 5px 18px;
+    margin: 0 4px;
+    font-weight: 700;
+}
+
+/* Audio */
+#pulseaudio {
+    color: @secondary;
+    background: alpha(@surface_container, 0.94);
+    border-radius: 14px;
+    padding: 5px 13px;
+    margin: 0 4px;
+}
+
+#pulseaudio.muted {
+    color: @on_surface_variant;
+}
+
+/* Network */
+#network {
+    color: @tertiary;
+    background: alpha(@surface_container, 0.94);
+    border-radius: 14px;
+    padding: 5px 13px;
+    margin: 0 4px;
+}
+
+#network.disconnected {
+    color: @error;
+}
+
+/* System tray */
+#tray {
+    background: alpha(@surface_container, 0.94);
+    border: 1px solid alpha(@outline_variant, 0.35);
+    border-radius: 14px;
+    padding: 5px 12px;
+    margin: 0 4px;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
+
+/* Tooltips */
+tooltip {
+    background: @surface_container;
+    color: @on_surface;
+    border: 1px solid alpha(@outline, 0.4);
+    border-radius: 12px;
+}
+
+tooltip label {
+    color: @on_surface;
+    padding: 5px;
+}
+
+/* Calendar */
+calendar {
+    color: @on_surface;
+    background: @surface_container;
+}
+
+calendar:selected {
+    color: @on_primary;
+    background: @primary;
+}
+
+calendar.header {
+    color: @primary;
+}
+
+calendar.button {
+    color: @secondary;
+}
+
+calendar.highlight {
+    color: @tertiary;
+}
