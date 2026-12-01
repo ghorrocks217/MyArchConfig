@@ -291,7 +291,6 @@ hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("librewolf"))
 hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("spotify-launcher"))
-hl.bind(mainMod .. " + F", hl.dsp.exec_cmd("luciole"))
 hl.bind(mainMod .. " + ALT" .. " + D", hl.dsp.exec_cmd("discord --disable-gpu"))
 
 -- Notification center
