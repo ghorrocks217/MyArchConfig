@@ -56,7 +56,7 @@ hl.config({
 
 -- Set programs that you use
 local terminal    = "kitty"
-local fileManager = "dolphin"
+local fileManager = "luciole"
 local menu        = "hyprlauncher"
 
 
