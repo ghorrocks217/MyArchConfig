@@ -1,0 +1,179 @@
+
+@import "colors.css";
+
+/* Global */
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Notification popup */
+.notification-row {
+    outline: none;
+    margin: 6px 12px;
+}
+
+.notification-background {
+    background: alpha(@surface_container, 0.97);
+    border: 1px solid alpha(@outline_variant, 0.5);
+    border-radius: 16px;
+}
+
+.notification {
+    background: transparent;
+    border-radius: 16px;
+    padding: 8px;
+}
+
+.notification-content {
+    padding: 8px;
+}
+
+.summary {
+    color: @primary;
+    font-weight: 700;
+}
+
+.body {
+    color: @on_surface;
+}
+
+.time {
+    color: @on_surface_variant;
+}
+
+.close-button {
+    background: @surface_variant;
+    color: @on_surface_variant;
+    border-radius: 50%;
+    padding: 4px;
+}
+
+.close-button:hover {
+    background: @error;
+    color: @on_error;
+}
+
+/* Notification actions */
+.notification-action {
+    background: @surface_container_high;
+    color: @primary;
+    border: 1px solid alpha(@outline_variant, 0.4);
+    border-radius: 10px;
+    margin: 5px;
+    padding: 7px;
+}
+
+.notification-action:hover {
+    background: @primary_container;
+    color: @on_primary_container;
+}
+
+/* Control center */
+.control-center {
+    background: alpha(@background, 0.97);
+    border: 1px solid alpha(@outline, 0.4);
+    border-radius: 20px;
+    padding: 12px;
+}
+
+/* Control center title */
+.widget-title {
+    color: @primary;
+    font-size: 16px;
+    font-weight: 800;
+    margin: 8px;
+}
+
+.widget-title > button {
+    background: @surface_container_high;
+    color: @on_surface;
+    border-radius: 10px;
+    padding: 6px 12px;
+}
+
+.widget-title > button:hover {
+    background: @primary;
+    color: @on_primary;
+}
+
+/* Do not disturb */
+.widget-dnd {
+    background: @surface_container;
+    border-radius: 14px;
+    padding: 10px;
+    margin: 5px;
+}
+
+.widget-dnd > switch {
+    background: @surface_variant;
+}
+
+.widget-dnd > switch:checked {
+    background: @primary;
+}
+
+/* Buttons */
+.widget-buttons-grid {
+    background: transparent;
+    margin: 5px;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button {
+    background: @surface_container;
+    color: @on_surface;
+    border: 1px solid alpha(@outline_variant, 0.3);
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button:hover {
+    background: @primary_container;
+    color: @on_primary_container;
+}
+
+/* Volume and brightness sliders */
+scale trough {
+    background: @surface_variant;
+    border-radius: 10px;
+    min-height: 6px;
+}
+
+scale highlight {
+    background: @primary;
+    border-radius: 10px;
+}
+
+scale slider {
+    background: @primary;
+    border: none;
+    min-width: 14px;
+    min-height: 14px;
+}
+
+/* Calendar */
+.widget-calendar {
+    background: @surface_container;
+    border-radius: 14px;
+    padding: 10px;
+    margin: 5px;
+}
+
+.widget-calendar label {
+    color: @on_surface;
+}
+
+.widget-calendar:selected {
+    background: @primary;
+    color: @on_primary;
+}
+
+/* Empty notifications */
+.blank-window {
+    background: transparent;
+}
+
+.widget-label {
+    color: @on_surface_variant;
+}
