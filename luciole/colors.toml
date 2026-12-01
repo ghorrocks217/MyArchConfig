@@ -1,0 +1,36 @@
+[colors]
+primary = "#f9b1da"
+on_primary = "#501e3f"
+primary_container = "#6b3457"
+on_primary_container = "#ffd8eb"
+
+secondary = "#debece"
+on_secondary = "#3f2a36"
+secondary_container = "#57404d"
+on_secondary_container = "#fbd9ea"
+
+tertiary = "#f4ba9e"
+on_tertiary = "#4b2714"
+tertiary_container = "#653d28"
+on_tertiary_container = "#ffdbcb"
+
+error = "#ffb4ab"
+on_error = "#690005"
+error_container = "#93000a"
+on_error_container = "#ffdad6"
+
+surface = "#181115"
+on_surface = "#eddfe4"
+on_surface_variant = "#d3c2c9"
+
+surface_container_low = "#211a1d"
+surface_container = "#251e21"
+surface_container_high = "#30282c"
+surface_container_highest = "#3b3236"
+
+outline_variant = "#4f4349"
+shadow = "#000000"
+scrim = "#000000"
+
+hover = "#6b3457"
+on_hover = "#ffd8eb"
