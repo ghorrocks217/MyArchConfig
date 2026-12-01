@@ -8,6 +8,7 @@ My personal Arch Linux desktop configuration, built around Hyprland and a collec
 - **Waybar**: Status bar.
 - **Kitty**: Terminal emulator.
 - **Fish**: Interactive shell.
+- **CAVA**: Audio visualizer.
 - **Hyprpaper**: Wallpaper management.
 - **Hyprlauncher**: Application launcher.
 - **Hyprtoolkit**: Hyprland-native toolkit configuration.
@@ -31,7 +32,7 @@ sudo pacman -Syu
 sudo pacman -S --needed \
   base-devel git \
   hyprland hyprpaper hyprlauncher hyprtoolkit \
-  waybar kitty fish \
+  waybar kitty fish cava \
   swaync matugen \
   networkmanager network-manager-applet \
   pipewire pipewire-pulse wireplumber \
@@ -53,7 +54,7 @@ sudo systemctl enable --now NetworkManager
 
 ### 3. Install an AUR helper
 
-This guide uses `yay`. AUR packages are community-maintained, not official Arch packages.
+This guide uses `yay`.
 
 ```bash
 git clone https://aur.archlinux.org/yay.git
@@ -82,19 +83,25 @@ cd MyArchConfig
 ```bash
 mkdir -p ~/.config
 
-for dir in hypr kitty waybar swaync matugen luciole; do
-    if [ -e "$HOME/.config/$dir" ]; then
+for dir in hypr kitty waybar swaync matugen luciole cava; do
+    if [ -e "$HOME/.config/$dir" ] || [ -L "$HOME/.config/$dir" ]; then
         mv "$HOME/.config/$dir" "$HOME/.config/$dir.backup"
     fi
 done
 ```
 
-### 7. Copy the configurations
+### 7. Install the configurations
 
 Run this from the repository directory:
 
 ```bash
-cp -r hypr kitty waybar swaync matugen luciole ~/.config/
+cp -r hypr kitty waybar swaync matugen luciole cava ~/.config/
+```
+
+To make changes in the repository apply directly to your configuration, use symlinks instead of copying. For example:
+
+```bash
+ln -s "$PWD/cava" "$HOME/.config/cava"
 ```
 
 ### 8. Set Luciole as the default file manager
@@ -186,6 +193,24 @@ Hyprland
 
 Some bindings depend on the corresponding application being installed.
 
+## CAVA
+
+CAVA is installed as part of the base application setup.
+
+Configuration location:
+
+```text
+~/.config/cava/config
+```
+
+Launch it in a terminal:
+
+```bash
+cava
+```
+
+If managed through a symlink, edit `cava/config` inside this repository.
+
 ## Matugen
 
 Generate theme colors from an image:
@@ -223,6 +248,7 @@ Check application availability:
 ```bash
 command -v luciole
 command -v waybar
+command -v cava
 command -v matugen
 ```
 
